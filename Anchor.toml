@@ -8,11 +8,14 @@ skip-lint = false
 [programs.localnet]
 subs3 = "4vWTjxHPJx6YzWeMfmimgeA2cMcyC9kXg3jqCq93mmo2"
 
+[programs.devnet]
+subs3 = "2tN8kHLNhvYy2XUE5N9WnYZyqtzbbkEEAWg9BuRXHDwS"
+
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]

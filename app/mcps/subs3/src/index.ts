@@ -34,7 +34,7 @@ import express from "express";
 dotenv.config();
 
 // Validate required environment variables
-const requiredEnvVars = ['SOLANA_RPC_URL', 'SOLANA_PROGRAM_ID', 'SOLANA_PRIVATE_KEY', 'PORT', 'AUTH_TOKEN', 'AUTH_HEADER'];
+const requiredEnvVars = ['SOLANA_RPC_URL', 'SOLANA_PROGRAM_ID', 'PORT', 'AUTH_TOKEN', 'AUTH_HEADER'];
 const missingEnvVars = requiredEnvVars.filter(envVar => !process.env[envVar]);
 
 if (missingEnvVars.length > 0) {
@@ -287,7 +287,6 @@ async function runServer() {
 }
 
 //runServer().catch(console.error);
-
 
 const app = express();
 app.use(express.json());
