@@ -2,6 +2,8 @@
 
 A Solana program built with Anchor that enables decentralized subscription management on the blockchain. Providers can create subscription plans, and the program handles subscription lifecycle management with SPL token payments.
 
+[![Demo Preview](https://github.com/user-attachments/assets/79823592-6b13-4e27-8a8d-9c7d9d88838f)](https://player.vimeo.com/video/1109930990?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479)
+
 ## Overview
 
 Subs3 allows service providers to create subscription-based offerings on Solana. The program manages subscription plans, handles payments in SPL tokens, and provides a foundation for building subscription-based dApps.
